@@ -1,16 +1,68 @@
-# React + Vite
+ React Product Card UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A beginner-friendly product card UI built using **React.js** and **Tailwind CSS**.
 
-Currently, two official plugins are available:
+📌 About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This project is a simple product card design created while learning React. It displays product images, names, prices, and descriptions using reusable React components and props.
 
-## React Compiler
+✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Reusable Product Card component
+- Dynamic product information using props
+- Product images and descriptions
+- Product pricing display
+- Styled using Tailwind CSS
+- Simple and clean UI design
 
-## Expanding the Oxlint configuration
+🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React.js
+- JavaScript
+- Tailwind CSS
+- HTML5
+
+📚 Concepts Practiced
+
+- React Functional Components
+- Props
+- Object Destructuring
+- JSX
+- Component Reusability
+- Tailwind CSS Styling
+
+🚀 Getting Started
+
+Clone the repository:
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+Navigate to the project folder:
+
+```bash
+cd react-product-card-ui
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Open the local URL displayed in your terminal.
+
+🎯 Learning Purpose
+
+This project was created for React practice to understand component reusability, props, and building UI layouts.
+
+👩‍💻 Author
+
+Created as part of my React.js learning journey.
